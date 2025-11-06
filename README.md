@@ -16,7 +16,6 @@ The figure below illustrates the humanoid with **rigid**, **parallel elastic**, 
 This repository contains the simulation environments, training, and evaluation scripts used in our paper:
 
 > *Compliant Pneumatic Feet for Online Adaptive Stiffness Control in Humanoid Walking* (2025)  
-> Authors: I.Frizza, M.Austin, K.Nakajima
 
 We study humanoid locomotion with:
 - **Rigid joints** (baseline torque control)
